@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEEZEMASTERS | Quiz</title>
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<body class="quiz-page">
+    <div class="transition-overlay"></div>
+
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="logo.image.png" alt="Steezemasters Logo" class="brand-logo">
+            <span class="brand-name">STEEZEMASTERS</span>
+        </div>
+        <nav>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="page2.html" class="nav-link">brands</a>
+            <a href="page3.html" class="nav-link">About</a>
+            <a href="page4.html" class="nav-link">Credits</a>
+        </nav>
+    </header>
+
+    <main class="quiz-hero">
+        <div class="quiz-content">
+            <h1 class="hero-title">FIND YOUR <br><span class="outline-text">MATCH.</span></h1>
+            
+            <form id="ski-quiz" class="modern-form">
+                <div class="question-block">
+                    <p class="question-text">01. Where do you spend your time?</p>
+                    <div class="options">
+                        <label class="radio-label"><input type="radio" name="terrain" value="park"> <span>The Terrain Park</span></label>
+                        <label class="radio-label"><input type="radio" name="terrain" value="groomers"> <span>On-Piste / Groomers</span></label>
+                        <label class="radio-label"><input type="radio" name="terrain" value="backcountry"> <span>Deep Powder</span></label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p class="question-text">02. What is your ability level?</p>
+                    <div class="options">
+                        <label class="radio-label"><input type="radio" name="level" value="beginner"> <span>Beginner</span></label>
+                        <label class="radio-label"><input type="radio" name="level" value="intermediate"> <span>Intermediate</span></label>
+                        <label class="radio-label"><input type="radio" name="level" value="expert"> <span>Expert</span></label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <p class="question-text">03. How do you like to ski?</p>
+                    <div class="options">
+                        <label class="radio-label"><input type="radio" name="style" value="playful"> <span>Playful</span></label>
+                        <label class="radio-label"><input type="radio" name="style" value="aggressive"> <span>Charging</span></label>
+                    </div>
+                </div>
+
+                <button type="button" class="quiz-button" onclick="calculateResult()">GENERATE RESULT</button>
+            </form>
+            
+
+            <div id="result-display"></div>
+        </div>
+    </main>
+
+    <script src="script1.js"></script>
+</body>
+</html>
